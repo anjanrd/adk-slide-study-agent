@@ -1,0 +1,3 @@
+This is a test note for the ADK MCP slide study agent.
+Topics: thermodynamics, entropy, heat transfer.
+Formula: Q = mcΔT.

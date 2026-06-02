@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.env
+
+# ADK generated files
+.adk/
+multi_tool_agent/.adk/
+artifacts/
+*.db
+
+# Private slide files
+slide_pdfs/*.pdf
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
